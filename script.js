@@ -1,3 +1,33 @@
+// ハンバーガーメニューの制御
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+
+    if (hamburger) {
+        hamburger.addEventListener('click', function() {
+            this.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // メニューリンク選択時にメニューを閉じる
+        const navLinks = navMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    }
+
+    // ウィンドウリサイズ時にメニューをリセット
+    window.addEventListener('resize', function() {
+        if (window.innerWidth > 768) {
+            hamburger?.classList.remove('active');
+            navMenu?.classList.remove('active');
+        }
+    });
+});
+
 // スムーズスクロール
 function scrollToContact() {
     const contactSection = document.getElementById('contact');
