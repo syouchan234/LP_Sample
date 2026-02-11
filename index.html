@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFlow - デジタル革新をもたらすITソリューション企業</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ナビゲーション -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">TechFlow</div>
+            <ul class="nav-menu">
+                <li><a href="#services">サービス</a></li>
+                <li><a href="#features">特徴</a></li>
+                <li><a href="#cases">実績</a></li>
+                <li><a href="#contact" class="cta-btn">お問い合わせ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>デジタル革新を、<br>あなたのビジネスへ</h1>
+            <p>最先端のIT技術で、ビジネスの課題を解決し、新しい成長機会を創造します</p>
+            <button class="hero-btn" onclick="scrollToContact()">今すぐ相談する</button>
+        </div>
+        <div class="hero-image">
+            <div class="floating-box">
+                <div class="code-snippet">&lt;solution&gt;</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- サービスセクション -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>主なサービス</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>クラウド構築</h3>
+                    <p>スケーラブルで安全なクラウドインフラストラクチャの設計・構築・運用</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤖</div>
+                    <h3>AI・機械学習</h3>
+                    <p>ビジネス課題解決に特化したAIシステムの開発と導入支援</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔒</div>
+                    <h3>セキュリティ対策</h3>
+                    <p>最新の脅威に対応した包括的なセキュリティソリューション</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>アプリ開発</h3>
+                    <p>iOSとAndroidの両プラットフォームに対応したネイティブアプリ開発</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>データ分析</h3>
+                    <p>ビッグデータの収集・分析で経営判断をサポート</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>デジタル変革</h3>
+                    <p>企業のDX推進を総合的にサポート</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特徴セクション -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>選ばれる理由</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h3>✓ 充実した実績</h3>
+                    <p>500社以上のクライアント企業との実績で、あらゆる業界に対応するノウハウを保有</p>
+                </div>
+                <div class="feature-item">
+                    <h3>✓ 専門的な人材</h3>
+                    <p>認定資格を持つシニアエンジニアと最新技術に精通するスペシャリストのチーム</p>
+                </div>
+                <div class="feature-item">
+                    <h3>✓ 迅速なサポート</h3>
+                    <p>24時間体制のテクニカルサポートで、いつでも対応可能</p>
+                </div>
+                <div class="feature-item">
+                    <h3>✓ コスト最適化</h3>
+                    <p>最適な技術選択でTCOを削減し、ROIを最大化</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 実績セクション -->
+    <section id="cases" class="cases">
+        <div class="container">
+            <h2>導入実績</h2>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <h3>大手金融機関</h3>
+                    <p>クラウド移行による運用コスト40%削減</p>
+                    <span class="case-tag">クラウド構築</span>
+                </div>
+                <div class="case-card">
+                    <h3>製造業</h3>
+                    <p>AI導入による生産効率35%向上</p>
+                    <span class="case-tag">AI・機械学習</span>
+                </div>
+                <div class="case-card">
+                    <h3>小売チェーン</h3>
+                    <p>セキュリティ強化と対応自動化を実現</p>
+                    <span class="case-tag">セキュリティ</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>お問い合わせ</h2>
+            <p>まずは無料でご相談ください</p>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="会社名" required>
+                <input type="email" placeholder="メールアドレス" required>
+                <textarea placeholder="ご質問やご相談内容" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">送信する</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TechFlow Inc. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">プライバシーポリシー</a>
+                <a href="#">利用規約</a>
+                <a href="#">お問い合わせ</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
